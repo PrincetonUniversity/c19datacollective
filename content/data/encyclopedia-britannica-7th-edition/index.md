@@ -1,5 +1,5 @@
 +++
-title = "Encyclopedia Britannica: Seventh edition: A machine-readable text transcription"
+title = "Encyclopedia Britannica, 7th edition: A Machine-Readable Text Transcription"
 authors = ["Peter Melville Logan"]
 date = 2026-12-09
 description = "The Nineteenth-Century Knowledge Project presents a machine-readable transcription of the seventh edition of Encyclopedia Britannica (1830–42) in TEI XML and plain text."
