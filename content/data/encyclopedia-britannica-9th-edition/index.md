@@ -13,7 +13,7 @@ Produced by the Nineteenth-Century Knowledge Project
 
 Directed by [Peter Melville Logan](https://orcid.org/0000-0003-2362-8282), Visiting Professor of English, [King's College, London](https://ror.org/0220mzb33), and Emeritus Professor of English, [Temple University](https://ror.org/00kx1jb78), <peter.logan@temple.edu>
 
-Funded by:
+### Funded by:
 
 [_National Endowment for the Humanities_](https://ror.org/02vdm1p28)
 
