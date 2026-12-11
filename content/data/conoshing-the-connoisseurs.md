@@ -1,9 +1,9 @@
-d+++
++++
 title = "Conoshing the Connoisseurs: The Early Writings of Bernard and Mary Berenson"
 authors = ["Alexandra Provo"]
 date = 2026-12-11
 description = "A bibliography of works published by Bernard and Mary Berenson from 1890 to 1903 that highlights Mary’s scholarship and traces the two art critics’ intellectual network."
-draft = true
+draft = false
 
 [extra]
 
