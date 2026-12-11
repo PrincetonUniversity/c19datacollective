@@ -6,7 +6,7 @@ description = "A bibliography of works published by Bernard and Mary Berenson fr
 draft = true
 
 [extra]
-# Add the dataset DOI and Princeton Data Commons catalog URL before publishing.
+
 doi = "https://doi.org/10.34770/4h8p-dc56"
 pdc_url = "https://doi.org/10.34770/4h8p-dc56"
 +++
