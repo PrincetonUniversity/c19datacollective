@@ -1,0 +1,269 @@
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/data_page.css" />
+<title>Encyclopedia Britannica, 9th Edition: A Machine-Readable Text Transcription | Nineteenth-Century Data Collective</title>
+    <meta name="author" content="Peter Melville Logan" />
+    <meta name="description" content="The Nineteenth-Century Knowledge Project presents a machine-readable transcription of the ninth edition of Encyclopedia Britannica (1875–89) in TEI XML and plain text." />
+
+    <script async src="/elasticlunr.min.js"></script>
+    <script async src="/search_index.en.js"></script>
+  </head>
+
+  <body>
+    <header id="menu">
+  <div class="menu-inner">
+    <a id="menu-title" href="/">C19 Data Collective</a>
+    <input id="menu-toggle-button" type="checkbox" />
+    <label id="menu-toggle-label" for="menu-toggle-button">Menu</label>
+    <ul id="menu-items">
+      <li><a href="/submit">Submission</a></li>
+      <li><a href="/criteria">Criteria</a></li>
+      <li><a href="/resources">Resources</a></li>
+      <li><a href="/data">Our Data</a></li>
+      <li><a href="/people">People</a></li>
+      <li><button popovertarget="search-dialog">Search</button></li>
+    </ul>
+  </div>
+</header>
+
+<dialog popover id="search-dialog">
+  <div id="search-dialog-inner">
+    <input
+      id="search-bar"
+      type="search"
+      placeholder="What are you looking for?"
+    />
+    <div id="search-results"><p>No results found.</p></div>
+    <button popovertarget="search-dialog">Close</button>
+  </div>
+</dialog>
+
+
+    
+
+    <main class="data-page">
+      
+  <h1>Encyclopedia Britannica, 9th Edition: A Machine-Readable Text Transcription</h1>
+
+  <dl class="metadata">
+    
+      <dt>Author(s)</dt>
+      <dd>Peter Melville Logan</dd>
+    
+    
+      <dt>Date</dt>
+      <dd>2026-12-09</dd>
+    
+    
+      <dt>DOI</dt>
+      <dd><a href="https://doi.org/10.34770&#x2F;cc4m-p541">10.34770&#x2F;cc4m-p541</a></dd>
+    
+  </dl>
+
+  <article><p>Produced by the Nineteenth-Century Knowledge Project</p>
+<p>Directed by <a href="https://orcid.org/0000-0003-2362-8282">Peter Melville Logan</a>, Visiting Professor of English, <a href="https://ror.org/0220mzb33">King’s College, London</a>, and Emeritus Professor of English, <a href="https://ror.org/00kx1jb78">Temple University</a>, <a href="mailto:peter.logan@temple.edu">peter.logan@temple.edu</a></p>
+<h3 id="funded-by">Funded by:</h3>
+<p><a href="https://ror.org/02vdm1p28"><em>National Endowment for the Humanities</em></a></p>
+<p><a href="https://ror.org/030prv062"><em>Institute of Museum and Library Services</em></a> via <a href="https://ror.org/04bdffz58"><em>Drexel University</em></a></p>
+<p><a href="https://ror.org/00kx1jb78"><em>Temple University</em></a></p>
+<p>Released: 2022-24</p>
+<p>Languages: English</p>
+<h2 id="project-description"><strong>Project Description</strong></h2>
+<p>The <a href="https://tu-plogan.github.io">Nineteenth-Century Knowledge Project</a> (KP) uses historical editions of <em>Encyclopedia Britannica</em> to understand how knowledge was constructed and how it changed during the long nineteenth century. We undertook the project with the understanding that there are many forms of knowledge or knowledge traditions (Burke). Our research focus is on the “official” or dominant form of knowledge. We are studying it in order to better understand how changing social values impact the nature of official knowledge over time.</p>
+<p>We are supplying two separate data sets: the full text of the 7<sup>th</sup> (1830-42) and 9<sup>th</sup> (1875-89) editions of <em>Britannica</em>. We have released these two data sets in both TEI-encoded and plain text formats. Two further historical editions are in progress.</p>
+<h3 id="why-britannica"><em>Why Britannica?</em></h3>
+<p>This encyclopedia was the most authoritative general reference source in English during the nineteenth century. It provides a pre-curated data set of what constituted official knowledge at the time. It also reflects the endemic prejudices of Victorian Britain, endorsing the racism of the British Empire and the disempowerment of women through domestic ideology. These were not flaws or blemishes in some ideal construction of knowledge. Rather, they demonstrate the degree to which official knowledge always incorporates prevailing social values in its construction and is never not socially constituted. These biases also demonstrate the degree to which race and gender were imbricated in the construction of knowledge in the 19<sup>th</sup> century, and that makes these documents valuable to researchers interested in all aspects of the history of knowledge.</p>
+<p>Excellent work has been done to identify bias and stereotypes in data sets using different machine learning methods. (See for example: Babaeianjelodar, et al.; Beelen, et al.; Bode; Charlesworth, et al.; Chen, et al.; Durrheim, et al.; Nelson; Petrolini, et al.) However, the majority of such work is done with present-day materials, due to the ready availability of data sets like Wikipedia and databases of journal articles.</p>
+<p>Nineteenth-century studies could benefit by bringing similar methods to bear on nineteenth-century data, and <em>Britannica</em> is a logical choice. Unfortunately, existing textual data for historical <em>Britannica</em> editions (from Hathi Trust, Internet Archive, and the National Library of Scotland) are produced by fully automated, uncorrected Optical Character Recognition (OCR) methods that produce high error rates that can impact the validity of study results.</p>
+<h3 id="data-curation"><em>Data curation</em></h3>
+<p>This weakness in existing textual data led us to create “Encyclopedia Britannica: A machine-readable text transcription.” With the help of an NEH Digital Humanities Advancement Grant in 2018, the we successfully digitized text from four editions of <em>Britannica</em> (Logan and Greenberg)<em>.</em></p>
+<ul>
+<li>3rd ed. 18 vols., 1788-1797</li>
+<li>7th ed. 21 vols. 1830-1842</li>
+<li>9th ed. 25 vols. 1875-1889</li>
+<li>11th ed. 29 vols. 1910-1911</li>
+</ul>
+<p>These editions were of comparable size and consisted primarily of original articles (Kogan), and so they have the least redundancy in the data. Together, they comprise a temporal map of British knowledge and its transformation from the French Revolution to WWI. To date we have released the 7<sup>th</sup> and 9<sup>th</sup> editions.</p>
+<p>The subject metadata of the data set (described below) makes it possible to create subsets of entries within particular knowledge domains, such as engineering. Such subsets also provide a basis for comparative studies that identify difference between and among knowledge domains.</p>
+<h3 id="other-potential-uses"><em>Other potential uses</em></h3>
+<ul>
+<li><em>Historians:</em> Because the collection spans 120 years, historians of knowledge will welcome it as a new means to track changes in dominant ideas over time.</li>
+<li><em>Linguists:</em> The collection provides a fresh data set to explore language usage during the nineteenth century.</li>
+<li><em>Geographers:</em> The Encyclopedia includes geographic coordinates for many places discussed in the text, making it possible for geographers to create maps from the data set.</li>
+<li><em>Teachers:</em> Victorianists working on nineteenth-century culture and its products can benefit from researching topics in the data set and using individual entries for teaching.</li>
+</ul>
+<h3 id="overlapping-data"><em>Overlapping data</em></h3>
+<p>The best textual data currently available is from Project Gutenberg, who published corrected textual data for 65% of the 11<sup>th</sup> edition, and it is the gold standard for OCR-derived text. We reached out to its creator, Don Kretz, and he is now collaborating with us on refining our textual data. In addition, we are incorporating his textual data for that part of the 11<sup>th</sup> edition.</p>
+<h2 id="collection-creation-methodology"><strong>Collection &amp; Creation Methodology</strong></h2>
+<h3 id="collection"><em>Collection</em></h3>
+<p>High-resolution public domain images of the selected four editions are readily available from online archives. We chose specific sources based on the reproduction quality of the images.</p>
+<ul>
+<li>Encyclopaedia Britannica. 9th ed. 25 vols. NY: Charles Scribner’s Sons, 1875-1889.<em><sup class="footnote-reference"><a href="#1">1</a></sup></em>
+<ul>
+<li>Print source in UC Berkeley Library. Internet Archive, JP2 format. Digitized by California Digital Archive.</li>
+</ul>
+</li>
+</ul>
+<h3 id="data-creation"><em>Data creation</em></h3>
+<p>We used ABBYY FineReader (AFR) to run Optical Character Recognition (OCR) on all text in the editions.<sup class="footnote-reference"><a href="#2">2</a></sup> Since we wanted a data set for text mining, we did not OCR images, marginal glosses, catchwords, or running headers. Tabular data is uncorrected in the TEI edition and omitted from the TXT edition.</p>
+<p>Undergraduate research assistants did the bulk of the OCR work, funded by the <a href="https://cutt.ly/3r5Ek3q">National Endowment for the Humanities</a>. Pages have a 2-column layout, and students manually blocked out the two text columns, excluding images and their captions.</p>
+<figure id="ocr-text-regions">
+  <img src="ocr-text-regions.png" alt="A scanned Britannica page on reptiles showing the two text columns outlined in green for OCR." />
+  <figcaption>A scanned Britannica page on reptiles showing the two text columns outlined in green for OCR.</figcaption>
+</figure>
+<p>Because footnote numbers are smaller than regular text, OCR had difficulty identifying them. To solve this problem, the student RAs added symbols in the text to indicate marginal and footnote sigla.<sup class="footnote-reference"><a href="#3">3</a></sup> They also created separate text regions for their note text, to improve our ability to identify and isolate notes in the material. Note text was then inserted into the text at the point of the sigla.­­­­</p>
+<p>We achieved accuracy rates of &gt;99.5% for the 7<sup>th</sup> and 9<sup>th</sup> editions.</p>
+<h3 id="data-processing"><em>Data Processing</em></h3>
+<p>We output OCR data as a DOCX file for each print page (because it is an XML-format and the version of AFR we used did not output directly to XML). Dr. Logan used XSLT in Oxygen to transform DOCX into TEI.<sup class="footnote-reference"><a href="#4">4</a></sup> Graduate Research Assistants at Temple University created a Python script that concatenated the TEI page files into a continuous file. The script then chunked the file at the beginning of each encyclopedia entry and generated a separate file for each entry. <em>All data is stored as one entry per file.</em></p>
+<p>The script also extracted data from a spreadsheet to add page metadata to the files. Prof. Logan created additional Python scripts to correct common OCR errors and refine the output. Don Kretz created PHP scripts to identify and remove soft hyphens by comparing hyphenated words to other instances of the same token in the edition and to correct additional OCR errors. Scripts and XSLT stylesheets used to produce this edition are available to review at <a href="https://github.com/TU-plogan/kp-editions-PUL/tree/main/code">https://github.com/TU-plogan/kp-editions-PUL/tree/main/code</a>.</p>
+<h3 id="indexing"><em>Indexing</em></h3>
+<p>Working with the <a href="https://mrc.cci.drexel.edu/research/">Metadata Research Center</a> (MRC) at Drexel University, we added subject metadata for every entry in the two editions, using controlled vocabularies whose terms link to named authority files. We used an automated vocabulary server, <a href="https://cci.drexel.edu/mrc/research/hive/">HIVE2</a>, that was created by the MRC to generate index terms using the RAKE algorithm. We supplemented index terms with Named Entity Recognition results from Stanford University’s <a href="https://stanfordnlp.github.io/stanza/">Stanza</a>, to increase our accuracy for two fields: General Entities (NER Topics) and Location (NER Geo). At the end of the procedure, we added index terms to the &lt;teiHeader&gt; section of each entry file, using Python. A full description of the procedure is available at <a href="https://tu-plogan.github.io/source/c_auto_md_process.html">KP/Automated Metadata Procedure</a>.</p>
+<p><strong>Data Structure</strong></p>
+<p>Directory structure: The two editions have identical parallel storage structures. The top-level directory for each is labelled eb + the edition number: eb09. Each edition has three directories within it.</p>
+<ol>
+<li>TXT contains the current plain text version,</li>
+<li>XML is for the TEI edition,</li>
+<li>ZIP has compressed versions of both the TXT and XML directories.</li>
+</ol>
+<p>The TXT and xml directories contain the full text of the <em>Britannica</em> edition, and each is subdivided into directories for files that begin with an alphabetical letter and are contained in a named volume of the print encyclopedia. Thus, a1 contains all entries beginning with “A” in volume 1 of the 9th edition. This system prevents directories from becoming too unwieldy, as several letters span thousands of entries and multiple encyclopedia volumes.</p>
+<div class="joplin-table-wrapper"><table><tbody><tr><th><pre><code>eb09</code></pre></th><th></th><th></th><th></th></tr><tr><td></td><td><pre><code>TXT </code></pre></td><td></td><td></td></tr><tr><td></td><td></td><td><pre><code>a1</code></pre></td><td></td></tr><tr><td></td><td></td><td></td><td><pre><code>kp-eb0901-000101-0016.txt
+kp-eb0901-000101-0016m.yaml</code></pre></td></tr><tr><td></td><td></td><td></td><td><pre><code>kp-eb0901-000201-0017.txt
+kp-eb0901-000201-0017.yaml</code></pre></td></tr><tr><td></td><td></td><td></td><td><pre><code>kp-eb0901-000202-0017.txt
+kp-eb0901-000202-0017.yaml
+...</code></pre></td></tr><tr><td></td><td></td><td><pre><code>a2</code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>a3 </code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>b3</code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>…</code></pre></td><td></td></tr><tr><td></td><td><pre><code>XML</code></pre></td><td><pre><code>a1</code></pre></td><td><pre><code>kp-eb0901-000101-0016.xml
+kp-eb0901-000201-0017.xml
+kp-eb0901-000202-0017.xml
+...</code></pre></td></tr><tr><td></td><td></td><td><pre><code>a2</code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>a3</code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>b3 </code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>…</code></pre></td><td></td></tr><tr><td></td><td><pre><code>ZIP</code></pre></td><td></td><td></td></tr><tr><td></td><td></td><td><pre><code>TXT</code></pre></td><td></td></tr><tr><td></td><td></td><td><pre><code>XML</code></pre></td><td></td></tr></tbody></table></div>
+<p>In addition to its plain text (.TXT) files, the TXT directory also includes parallel files containing metadata specific to the TXT file. These are the same indexing terms included in the TEI files. We have encoded them as “sidecar” files; these have the same base filename but use a simple markup language (YAML) that can be opened in any plain-text editor. If you only want the TXT files, you can easily filter out the sidecars. If you want to work with subject term metadata and plain text files, you will find this format helpful.</p>
+<p>For a complete inventory of directories in the data sets for both the 7<sup>th</sup> and 9<sup>th</sup> editions, please seen the README.txt in the root directory of the edition.</p>
+<p>Filenames: Filenames are designed so that (1) files are alphabetically ordered in their original sequence, and (2) the source can be easily located in the print edition.</p>
+<ul>
+<li><em>Example:</em> “kp-eb0901-000101-0016.txt”
+<ul>
+<li>kp = Knowledge Project</li>
+<li>-eb0901 = <em>Encyclopedia Britannica</em>, 9th ed., print vol. 1</li>
+<li>-000101 = print page 0001, 1st entry on the page</li>
+<li>-0016 = last 4 digits of the source image file name (insures uniqueness)</li>
+<li>.txt/.xml = plain text (txt) or TEI (xml).</li>
+</ul>
+</li>
+</ul>
+<p>TXT files use the following conventions:</p>
+<ul>
+<li>Page header includes the edition title, version number, source acknowledgement, license, and edition, volume, and page number for the entry.</li>
+<li>Page breaks are indicated within running text as [edition:volume:page], i.e. [9:2:105].</li>
+<li>Footnotes are included in line at the point of the siglum with a caret followed by bracketed text: ^[1. Note text].</li>
+</ul>
+<p>XML files include the following:</p>
+<ul>
+<li>TEI header includes complete metadata for the edition, contributors, funders, editorial principles, a change log, and other information recommended by the TEI.</li>
+<li>Index terms are in the &lt;profileDesc&gt; section of the &lt;teiHeader&gt;. Each includes a prefaced URI for the named authority file.</li>
+<li>Page breaks include a prefaced URI for the online source image. URI resolves to full URL when output to display formats.</li>
+<li>Footnotes and marginal notes are included in-line at the point of the siglum.</li>
+</ul>
+<p>Editorial practices are fully documented at <a href="https://tu-plogan.github.io/source/c_editorial_standards.html">KP/Editorial Standards</a>.</p>
+<p>File sizes for the 9<sup>th</sup> edition:</p>
+<table><thead><tr><th><strong>version</strong></th><th><strong>format</strong></th><th><strong>segment</strong></th><th><strong>size</strong></th><th><strong># of files</strong></th><th><strong>date</strong></th></tr></thead><tbody>
+<tr><td>1.0</td><td>TEI (XML)</td><td>A-J</td><td>242 MB</td><td>9,605</td><td>2023-02-28</td></tr>
+<tr><td>1.0</td><td>TEI (XML)</td><td>K-Z</td><td>215 MB</td><td>8,167</td><td>2023-02-28</td></tr>
+<tr><td>1.0</td><td>Plain text (TXT)</td><td>A-Z</td><td>170 MB</td><td>17,772</td><td>2022-11-01</td></tr>
+</tbody></table>
+<h2 id="licensing"><strong>Licensing</strong></h2>
+<p>All text is CC BY 4.0.</p>
+<h2 id="contributors"><strong>CONTRIBUTORS</strong></h2>
+<h3 id="editor">Editor</h3>
+<p><a href="https://orcid.org/0000-0003-2362-8282">Dr. Peter M. Logan</a>, Emeritus Professor of English, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<h3 id="consultants">Consultants</h3>
+<h4 id="data-management">Data Management</h4>
+<p>Don Kretz, Distributed Proofreading</p>
+<h4 id="data-mining">Data Mining</h4>
+<p><a href="https://orcid.org/0000-0001-5599-3706">Dr. Matthew L. Jockers</a>, Senior Engineering Research Manager, <a href="https://ror.org/059hsda18">Apple</a></p>
+<h4 id="knowledge-organization">Knowledge Organization</h4>
+<p><a href="https://orcid.org/0000-0003-1506-2549">Dr. Joseph T. Tennis</a>, Professor, School of Information, <a href="https://ror.org/00cvxb145">University of Washington</a></p>
+<h4 id="metadata">Metadata</h4>
+<p><a href="https://orcid.org/0000-0001-7819-5360">Dr. Jane Greenberg</a>, Alice B. Kroeger Professor of Information Science; Director, Metadata Research Center; <a href="https://ror.org/04bdffz58">Drexel University</a></p>
+<h4 id="text-encoding">Text Encoding</h4>
+<p><a href="https://orcid.org/0000-0002-9102-9217">Dr. Marcus Bingenheimer</a>, Academic Director of the Loretta C. Duckworth Scholars Studio; Assoc. Professor of Religion and Asian Studies, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p><a href="https://orcid.org/0000-0002-4199-0130">Dr. Julia Flanders</a>, Professor of Practice in English; Director, Digital Scholarship Group, <a href="https://ror.org/04t5xt781">Northeastern University</a></p>
+<h3 id="production">Production</h3>
+<h4 id="metadata-1">Metadata</h4>
+<p><a href="https://orcid.org/0000-0003-4670-5690">Samantha Grabus</a>, PhD. Candidate, Information Science, <a href="https://ror.org/04bdffz58">Drexel University</a></p>
+<p><a href="https://orcid.org/0000-0002-2587-2134">Sonia Pascua</a>, Ph.D. Candidate, Information Science, <a href="https://ror.org/04bdffz58">Drexel University</a></p>
+<h4 id="python">Python</h4>
+<p><a href="https://orcid.org/0000-0003-0139-1771">Luling Huang</a>, Ph.D. Candidate, Media and Communication, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Gary Scales, Ph.D. Candidate, History, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Andrea Siotto, Ph.D. Candidate, History, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<h4 id="ocr">OCR</h4>
+<p>Bethany Farrell, Ph.D. Student, Art History, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Ian Gates, English, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Tyler Gittelman, English and Education, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Madeline Hammell, English and Art, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>James Kopaczewski, Ph.D. Student, History, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Nhan Nguyen, Business, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Joyce Rasing, M.S. Student, Geography and Urban Studies, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Katie Rogers, English, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<p>Rachel Stover, English, <a href="https://ror.org/04bdffz58">Temple University</a></p>
+<h4 id="technical-support">Technical Support</h4>
+<p>Jordan Hample, Academic Information Technology and Support Technician, the Loretta C. Duckworth Scholars Studio of <a href="https://ror.org/04bdffz58">Temple University</a> Libraries</p>
+<p>David Lacy, Director of Library Technology and Knowledge Management Services, <a href="https://ror.org/04bdffz58">Temple University</a> Libraries</p>
+<section class="bibliography">
+  <h2>Bibliography</h2>
+  <p>Babaeianjelodar, M. et al. “Quantifying Gender Bias in Different Corpora.” <em>29th World Wide Web Conference (WWW)</em>, edited by Quanta Comp Taiwan Mobile Co Ltd Chunghwa Telecom Microsoft Taipei City Govt Dept Informat Technol Zoom F. E. T. Web Good Elta H. D. Elta Technol Co Ltd Facebook Yahoo Res Pinterest Assoc Comp Machinery et al., Assoc Computing Machinery, Apr 20-24 2020, pp. 752-59. doi:10.1145/3366424.3383559.</p>
+<p>Beelen, Kaspar et al. “Whose News? Critical Methods for Assessing Bias in Large Historical Datasets.” <em>Computational Humanities Research</em>, vol. 1, 2025, doi:10.1017/chr.2025.10007.</p>
+<p>Bode, Katherine. “Why You Can’t Model Away Bias.” <em>Modern Language Quarterly</em>, vol. 81, no. 1, 2020, pp. 95-124, doi:10.1215/00267929-7933102.</p>
+<p>Burke, Peter. <em>A Social History of Knowledge, II. From the Encyclopédie to Wikipedia.</em> Polity, 2012.</p>
+<p>Charlesworth, T. E. S. et al. “Gender Stereotypes in Natural Language: Word Embeddings Show Robust Consistency across Child and Adult Language Corpora of More Than 65 Million Words.” <em>Psychol Sci</em>, vol. 32, no. 2, 2021, pp. 218-40, doi:10.1177/0956797620963619.</p>
+<p>Chen, J. W. et al. “A General Methodology to Quantify Biases in Natural Language Data.” <em>ACM CHI Conference on Human Factors in Computing Systems (CHI)</em>, edited by Assoc Comp Machinery Acm Sigchi et al., Assoc Computing Machinery, Apr 25-30 2020. doi:10.1145/3334480.3382949.</p>
+<p>Durrheim, K. et al. “Using Word Embeddings to Investigate Cultural Biases.” <em>Br J Soc Psychol</em>, 2022, pp. 617-29, doi:10.1111/bjso.12560.</p>
+<p>Kogan, Herman. <em>The Great EB: The Story of the Encyclopaedia Britannica.</em> University of Chicago Press, 1958.</p>
+<p>Logan, Peter Melville and Jane Greenberg. “Developing the Data Set of Nineteenth-Century Knowledge.” Office of the Digital Humanities, White Paper for HAA-261228-18, National Endowment for the Humanities, 31 May 2021.</p>
+<p>Nelson, L. K. “Leveraging the Alignment between Machine Learning and Intersectionality: Using Word Embeddings to Measure Intersectional Experiences of the Nineteenth Century Us South.” <em>Poetics</em>, vol. 88, 2021, p. 14, doi:10.1016/j.poetic.2021.101539.</p>
+<p>Petrolini, M. et al. “Automatic Detection of Sensitive Data Using Transformer-Based Classifiers.” <em>Future Internet</em>, vol. 14, no. 8, 2022, p. 15, doi:10.3390/fi14080228.</p>
+<p>Roe, Glenn et al. “Discourses and Disciplines in the Enlightenment: Topic Modeling the French Encyclopédie.” <em>Frontiers in Digital Humanities</em>, vol. 2, 2016, doi:10.3389/fdigh.2015.00008.</p>
+
+</section>
+<div class="footnote-definition" id="1"><sup class="footnote-definition-label">1</sup>
+<p>Scribner’s was the official American publisher of <em>Britannica.</em></p>
+</div>
+<div class="footnote-definition" id="2"><sup class="footnote-definition-label">2</sup>
+<p>While the educational version of ABBYY is proprietary, it had the highest accuracy of any available OCR programs at the time and achieved cleaner output than the available open-source software.</p>
+</div>
+<div class="footnote-definition" id="3"><sup class="footnote-definition-label">3</sup>
+<p>See <a href="https://tu-plogan.github.io/source/t_code_fnotes.html">https://tu-plogan.github.io/source/t_code_fnotes.html</a>.</p>
+</div>
+<div class="footnote-definition" id="4"><sup class="footnote-definition-label">4</sup>
+<p>The educational version of Oxygen is also proprietary but there was no comparable open-source solution available for large-scale XML processing and management when we began this project.</p>
+</div>
+</article>
+
+  <section id="dataview">
+    <h2>Data</h2>
+    <div id="dataview-canvas">
+    	<p>Loading data ...</p>
+    </div>
+    <p>Also available at <a href="https://datacommons.princeton.edu/discovery/catalog/doi-10-34770-cc4m-p541">Princeton Data Commons</a>.</p>
+  </section>
+
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <a href="mailto:c19@princeton.edu">Email Us</a>
+        <span>C19 Data Collective &copy; 2023</span>
+      </div>
+    </footer>
+
+    <script defer src="/js/script.js"></script>
+    <script defer src="/js/search.js"></script>
+  <script>
+    const PDC_URL = "https://datacommons.princeton.edu/discovery/catalog/doi-10-34770-cc4m-p541";
+  </script>
+  <script defer src="/js/dataview.js"></script>
+</body>
+</html>
